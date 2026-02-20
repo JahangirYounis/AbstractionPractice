@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AbstractionPractice", "AbstractionPractice\AbstractionPractice.csproj", "{4BEFEFE0-E997-4441-907B-21C8611CF67B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4BEFEFE0-E997-4441-907B-21C8611CF67B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BEFEFE0-E997-4441-907B-21C8611CF67B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BEFEFE0-E997-4441-907B-21C8611CF67B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BEFEFE0-E997-4441-907B-21C8611CF67B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CAC6D14D-02E6-4926-A228-D90735E44E3C}
+	EndGlobalSection
+EndGlobal
